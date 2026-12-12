@@ -2,7 +2,7 @@
 
 <h1><samp>Dylan Chauhan</samp></h1>
 
-<h2><samp>Physics/CS @ UC Berkeley </samp></h2>
+<h3><samp>Physics/CS @ UC Berkeley </samp></h3>
 
 <p>
   <a href="https://www.linkedin.com/in/dylan-chauhan/">Linkedin</a>
